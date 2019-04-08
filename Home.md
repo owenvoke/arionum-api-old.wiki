@@ -2,7 +2,7 @@
 
 The Arionum API project is a custom API endpoint for the Arionum blockchain.
 
-- [Main Arionum site](https://www.arionum.com)
+- [Main Arionum site](https://arionum.com)
 - [Block explorer](https://arionum.info)
 - [Arionum GitHub](https://github.com/arionum)
 
