@@ -1,6 +1,6 @@
 ### Accounts
 
-Retrieve a list of accounts:
+📄 Retrieve a list of accounts:
 
 ```http
 GET /1/accounts
@@ -14,7 +14,7 @@ GET /1/accounts/{address}
 
 ### Aliases
 
-Retrieve a list of aliases:
+📄 Retrieve a list of aliases:
 
 ```http
 GET /1/aliases
@@ -28,7 +28,7 @@ GET /1/alias/{alias}
 
 ### Blocks
 
-Retrieve a list of blocks:
+📄 Retrieve a list of blocks:
 
 ```http
 GET /1/blocks
@@ -62,7 +62,7 @@ GET /1/faucet/balance
 
 ### Masternodes
 
-Retrieve a list of masternodes:
+📄 Retrieve a list of masternodes:
 
 ```http
 GET /1/masternodes
@@ -76,7 +76,7 @@ GET /1/masternodes/{public_key}
 
 ### Mempools
 
-Retrieve a list of mempools:
+📄 Retrieve a list of mempools:
 
 ```http
 GET /1/mempools
@@ -90,7 +90,7 @@ GET /1/mempools/{transaction_id}
 
 ### Transactions
 
-Retrieve a list of transactions:
+📄 Retrieve a list of transactions:
 
 ```http
 GET /1/transactions
