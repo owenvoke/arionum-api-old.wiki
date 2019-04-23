@@ -7,7 +7,6 @@
 ## Schema
 
 ```graphql
-# source: https://arionum-api-dev.pxgamer.xyz/graphql
 # timestamp: Tue Apr 23 2019 15:48:45 GMT+0100 (British Summer Time)
 
 """An account"""
