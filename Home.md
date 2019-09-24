@@ -8,9 +8,7 @@ The Arionum API project is a custom API endpoint for the Arionum blockchain.
 
 ## API URL
 
-There is a live instance of the API available. The API should always be accessed over SSL.
-
-> https://aro-api.pxgamer.xyz
+The API should always be accessed over SSL.
 
 ## Verbs
 
